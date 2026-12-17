@@ -63,16 +63,6 @@ h2 { margin: 36px 0 8px; font-size: 1.4rem; }
   background: var(--img-bg);
   border-radius: 6px;
 }
-.placeholder {
-  display: grid;
-  place-items: center;
-  background: var(--chip-bg);
-  color: var(--accent);
-  font-size: 1.4rem;
-  font-weight: 600;
-}
-.placeholder div { padding: 0 16px; text-align: center; }
-.placeholder span { display: block; color: var(--muted); font-size: 0.95rem; font-weight: 400; }
 .pub h3 { margin: 0 0 6px; font-size: 1.05rem; line-height: 1.35; }
 .authors, .venue, .desc { margin: 0 0 6px; }
 .authors { font-size: 0.95rem; }
